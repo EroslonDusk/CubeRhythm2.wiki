@@ -113,9 +113,55 @@ time: 执行section的时间点，数值（单位为秒）
 section: 待执行的section，需存储到变量内，如{section1}
 
 ## 4. Malody，启动！
-打开Malody导入你想打开的曲子，进行手动对音
+打开Malody导入你想打开的曲子
 
-把歌曲信息那里的Offset抄下来，写到你的谱面配置文件的“偏移”上，以保证你后续的对音不会出错
+***
+
+1. 点这里
+
+![image](https://github.com/user-attachments/assets/8e520fd2-b872-443f-ab85-a158057c236c)
+
+***
+
+2. 再点这里
+
+![image](https://github.com/user-attachments/assets/6e81de4c-5b22-4f8c-9d1e-d9cd6e3ff1d9)
+
+***
+
+3. 点自动测量
+
+![C}ZF7{HNJM D`ATF Z3V 8F](https://github.com/user-attachments/assets/fcd31152-1b8e-48f3-908f-84a87215f80b)
+
+***
+
+4. 拿到偏移值
+
+![P$I7~XZ}N74YT@U)D{T~_A9](https://github.com/user-attachments/assets/d815df29-2712-4102-8caf-18e6adb05ff2)
+
+***
+
+5. 找到歌曲开始时间点，将时间乘以1000
+
+![OY$8}3~2%WL1LKPPR2EJF}G](https://github.com/user-attachments/assets/29b96b0e-f80a-4e40-8b69-17f463340986)
+
+***
+
+6. 将4.和5.获取的值相减，如果是个负数就没毛病
+
+![5@THINJHHAJF}CJ Z2GL{UG](https://github.com/user-attachments/assets/093c3cdd-4279-4119-8a2d-f2feea718064)
+
+***
+
+7. 把6.的值填写到malody那边，把6.的值的相反数填写到Cube Rhythm的谱面配置那边
+
+![G10VFHJQ6_{A})QGSGWZAEB](https://github.com/user-attachments/assets/8289a164-59d0-4e8c-8de2-10a09826d32f)
+![`X)_6}9_NS236NN$Q)4J I8](https://github.com/user-attachments/assets/f8b78b40-0ce0-409e-a621-cd42add18c18)
+
+***
+
+8. 没毛病的话，Malody那边音乐会从0秒开始播放，Cube Rhythm这边可以直接照抄Malody那边的时间了
+
 ## 5. 开写！
 打开Cube Rhythm服务端，进入服务器，输入/editor，你现在进入了一个制谱辅助工具
 
