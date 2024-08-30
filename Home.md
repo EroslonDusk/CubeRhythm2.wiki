@@ -10,7 +10,14 @@ Cube Rhythm服务端
 
 谱面配置文件名应为 [song]_properties.sk
 
-自行参考内置谱面文件和配置文件，把options里的改一改然后照搬loadChart()之前的部分就可以了
+### 谱面文件格式
+
+![image](https://github.com/user-attachments/assets/7d7a04a8-ff00-4207-83fa-8aff757c2ea1)
+
+### 谱面配置文件格式
+
+![image](https://github.com/user-attachments/assets/965060ef-1329-431e-96c7-29a3f51a5465)
+
 ## 3.了解Note类型
 ### Tap
 玩家需要将准星对准音符，在到达判定面时单击鼠标左或右键
