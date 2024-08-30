@@ -176,6 +176,8 @@ section: 待执行的section，需存储到变量内，如{section1}
 我们强烈推荐你先放flick音符再去切换到别的判定面上写，不然你的玩家可能会【数据删除】
 
 ## 6. 制作资源包
-找到官方的资源包，把**Malody生成的那个ogg文件**（或者你自己转码也行）放进/assets/minecraft/sounds/cr里，然后打开/assets/minecraft/sound.json照葫芦画瓢把你的歌曲信息修改上去，这样基本就完工了
+找到官方的资源包，把**Malody生成的那个ogg文件**（或者你自己转码也行）放进/assets/minecraft/sounds/cr里
+
+然后打开/assets/minecraft/sounds.json照葫芦画瓢把你的歌曲信息修改上去，这样基本就完工了
 
 最后打开你的谱面配置文件，修改歌曲路径，谱面制作完成
