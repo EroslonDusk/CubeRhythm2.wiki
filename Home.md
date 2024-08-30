@@ -177,14 +177,62 @@ section: 待执行的section，需存储到变量内，如{section1}
 最后打开你的谱面文件，修改歌曲路径，谱面前期工作准备完毕
 
 ## 6. 开写！
-打开Cube Rhythm服务端，进入服务器，输入/editor，你现在进入了一个制谱辅助工具
+1. 打开Cube Rhythm服务端，进入服务器，输入/editor，你现在进入了一个制谱辅助工具
 
-在你面前的7x7玻璃面板上放置音符，注意除Double外的音符只能**同时存在一个**（否则只记录第一个），Double音符**必须同时存在2个**，且**第一个音符必须在第二个音符的左边**（否则渲染连接线会出问题）
+![image](https://github.com/user-attachments/assets/994253d5-0839-45cb-acb5-2d559f6942a2)
 
-放置完成后，在聊天栏输入“朝向 时间（秒）”（例如w 11.45）这个时间你可以去Malody看，就在编辑器左边
+   你的快捷栏里会出现这些东西，按功能大致分为两类
 
-聊天栏提示绿色的谱面代码，即为生成成功，生成的谱面代码会记录在/plugins/skript/logs/generated.log上
+![image](https://github.com/user-attachments/assets/effd7164-197d-463b-b73d-97cf2e39ded5)
 
-将进行处理，拼接到你的谱面文件上，一段谱面就制作完成了
+2. 首先打开Malody，找到你的谱面，找到歌曲的BPM
 
-我们强烈推荐你先放flick音符再去切换到别的判定面上写，不然你的玩家可能会对你【数据删除】
+![image](https://github.com/user-attachments/assets/a2ded49e-3c18-4450-be68-fb5150356517)
+
+![image](https://github.com/user-attachments/assets/c1f60405-0fa1-4dcc-8308-8293bba7fffd)
+
+3. 然后我们输入 **/editor bpm 208(上图显示的BPM值)** 将BPM设定为这个值
+
+4. 在你面前的7x7玻璃面板上放置音符，注意面板上**只能有一种音符**，除Double外的音符只能**同时存在一个**（否则只记录第一个），Double音符**必须同时存在2个**，且**第一个音符必须在第二个音符的左边**（否则渲染连接线会出问题）
+
+![image](https://github.com/user-attachments/assets/0339de5c-ac48-4ff0-b812-820d521dc0b8)
+
+5. 放置完成后，使用快捷栏最后两格的物品来调整想要生成音符的时间点
+
+   这里我们拿一个时间点为例 比如你想在如图这个时间点创建音符
+
+![image](https://github.com/user-attachments/assets/6f48e5cc-645a-4574-b128-cf1462913a82)
+
+   我们记录当前的拍号，23拍的第3个小格，然后一拍又由4个小格组成
+
+   那么我们就先输入 **/b 23** 前往第23拍
+
+![image](https://github.com/user-attachments/assets/19dd2e2e-e7c1-4dd4-942c-3676b994fef2)
+
+   接下来我们输入 **/step 4** 代表一拍有4个小格
+
+![image](https://github.com/user-attachments/assets/e2f2f867-c479-44a8-a06e-b3df26fbe266)
+
+   然后我们手持 **步进一格** 右键两下，此时就是23拍的第3个小格
+
+Malody的小格数减1 = Cube Rhythm所在位置的分子
+
+![image](https://github.com/user-attachments/assets/2e59b840-971b-4a13-94c9-81ae6bc19703)
+
+   (可前往Malody检验时间是否一致)
+
+![image](https://github.com/user-attachments/assets/82dfdaf5-ec28-4f25-a76b-d9f0d4ca920e)
+
+   **白线处对应的是0/4，别看岔了！**
+
+6. 最后，我们在聊天栏输入 **w或a或s或d** 表示音符出现的方向，此时谱面代码开始生成
+
+![image](https://github.com/user-attachments/assets/e3b92770-17d4-45a1-9ba5-cedf16f425a1)
+
+7. 聊天栏提示绿色的谱面代码，即为生成成功，生成的谱面代码会记录在/plugins/skript/logs/generated.log上
+
+![image](https://github.com/user-attachments/assets/fac7835f-fb82-4cca-b64f-2f6e9932f10a)
+
+8. 将生成的代码去掉前面的时间部分，使用Tab给全文加一格缩进，最后拼接到你的谱面文件上，一段谱面就制作完成了
+
+PS: 我们强烈推荐你先放flick音符再去切换到别的判定面上写，不然你的玩家可能会对你【数据删除】
